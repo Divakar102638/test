@@ -4,7 +4,7 @@ on: push
 
 jobs:
   job1:
-    runs-on: ubuntu-latest
+    runs-on: latest-commit
 
     steps:
       - name: step1
